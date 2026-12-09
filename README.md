@@ -51,3 +51,8 @@ Portafolio de un estudio de arquitectura con un mapa 3D de relieve. Incluye un *
 E-commerce de perfumería con catálogo en JSON, filtros por género y notas olfativas, bolsa de compras, pedidos por WhatsApp, 11 idiomas y panel de administración local. Probado con Playwright.
 
 `React 19` `Tailwind CSS 4` `Vite` `Playwright` `i18n`
+
+### 🚧 LAUDESING *(en desarrollo · privado)*
+Sitio web para **Lau Designn**, estudio de diseño multidisciplinario en Medellín: intro cinematográfica con un mar en WebGL, portafolio con filtros y buscador, casos de estudio, servicios y contacto, en español e inglés. Proyecto para un cliente; el código no es público.
+
+`Next.js` `TypeScript` `Tailwind CSS 4` `GSAP` `WebGL` `Three.js`
