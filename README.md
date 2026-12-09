@@ -51,8 +51,3 @@ Portafolio de un estudio de arquitectura con un mapa 3D de relieve. Incluye un *
 E-commerce de perfumería con catálogo en JSON, filtros por género y notas olfativas, bolsa de compras, pedidos por WhatsApp, 11 idiomas y panel de administración local. Probado con Playwright.
 
 `React 19` `Tailwind CSS 4` `Vite` `Playwright` `i18n`
-
-## Estadísticas
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=zOspin&show_icons=true&hide_border=true&locale=es)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=zOspin&layout=compact&hide_border=true&locale=es)
