@@ -1,6 +1,6 @@
-# Hola, soy Emmanuel 👋
+# Hola, soy Emmanuel 
 
-Estudiante de **desarrollo de software** en **Medellín, Colombia**, con el objetivo de trabajar en **ingeniería de datos**.
+Estudiante de **desarrollo de software** en **Medellín, Colombia**, con el objetivo de trabajar en **Desarrollar software**.
 
 Me gusta construir productos completos, de la base de datos a la interfaz, y cada vez más me enfoco en el lado de los datos: modelarlos, transformarlos y convertirlos en algo útil.
 
