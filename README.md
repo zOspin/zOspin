@@ -1,32 +1,44 @@
-# Hola, soy Emmanuel 
+# Hola, soy Emmanuel Ospina 👋
 
-Estudiante de **desarrollo de software** en **Medellín, Colombia**, con el objetivo de trabajar en **Desarrollar software**.
+**Desarrollador de software** en Medellín, Colombia. Trabajo en **frontend, backend, automatizaciones e IA**: construyo productos completos, de la base de datos a la interfaz, y conecto la inteligencia artificial a procesos reales para que el trabajo repetitivo se haga solo.
 
-Me gusta construir productos completos, de la base de datos a la interfaz, y cada vez más me enfoco en el lado de los datos: modelarlos, transformarlos y convertirlos en algo útil.
-
-- 🎯 **Enfoque:** ingeniería de datos (pipelines, SQL, modelado de datos)
-- 🌱 **Aprendiendo:** <!-- ej.: Python para datos, SQL avanzado, Airflow, dbt, nube -->
-- 📫 **Contacto:** <!-- LinkedIn / correo -->
+- 💻 **Lo que hago:** sitios y plataformas web, aplicaciones, automatizaciones e integraciones con IA
+- 🤖 **IA aplicada:** agentes y asistentes con *function calling*, desarrollo asistido por IA (Claude, Claude Code, MCP)
+- 🌱 **Aprendiendo:** redes neuronales, LLMs y NLP con Python
+- 🌐 **Portafolio:** _próximamente_
+- 📫 **Contacto:** [LinkedIn](https://www.linkedin.com/in/emmanuel-ospina-londo%C3%B1o-05a246281/) · [Instagram](https://www.instagram.com/emmaospina_/) · [emmanuelospina758@gmail.com](mailto:emmanuelospina758@gmail.com)
 
 ## Tecnologías
-
-**Datos y backend**
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=databricks&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 
 **Frontend**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?logo=greensock&logoColor=black)
+
+**Backend y datos**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+
+**Automatización e IA**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)
+![Anthropic API](https://img.shields.io/badge/Anthropic_API-191919?logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)
 
 **Herramientas**
 
@@ -35,24 +47,41 @@ Me gusta construir productos completos, de la base de datos a la interfaz, y cad
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
+## Lo que ofrezco
+
+| | |
+|---|---|
+| 🌐 **Sitios y plataformas web** | Desde una landing que vende hasta la plataforma que opera un negocio |
+| 📱 **Aplicaciones y productos digitales** | De la idea al lanzamiento: diseño, desarrollo y despliegue |
+| ⚙️ **Automatizaciones** | Flujos, integraciones, agentes con IA y ventas por WhatsApp |
+| 🤖 **Asesoría en IA** | Ayudo a equipos a usar la IA de verdad en su trabajo diario |
+
 ## Proyectos destacados
 
-### 💰 [FinTrack](https://github.com/zOspin/Fintrack)
-Plataforma de finanzas personales: API REST con Express 5 y SQLite (migraciones, llaves foráneas, modo WAL), dashboard con gráficos y **JARVIS**, un asistente de IA que consulta y registra movimientos mediante *function calling* sin acceso directo a SQL. Cubierta por 22 pruebas de API.
+### 🧴 [ESSENCS](https://github.com/zOspin/ESSENCS) · [ver sitio](https://essencs.vercel.app)
+Tienda en línea de una perfumería: el cliente arma su pedido y lo envía por WhatsApp con un clic. Catálogo filtrable, 11 idiomas y panel de administración.
 
-`Node.js` `Express` `SQLite` `JWT` `Chart.js` `IA`
+`React 19` `Tailwind CSS 4` `Vite` `Playwright`
 
 ### 🗺️ [CONTRA/LUZ](https://github.com/zOspin/CONTRALUZ)
-Portafolio de un estudio de arquitectura con un mapa 3D de relieve. Incluye un **pipeline de datos geográficos**: descarga elevación pública (AWS Terrain Tiles) y costas (Natural Earth), las procesa y empaqueta en texturas listas para el navegador.
+Portafolio de un estudio de arquitectura: sus obras se recorren sobre un mapa 3D de relieve, generado con un pipeline propio de datos geográficos abiertos.
 
-`React` `Three.js` `GSAP` `Node.js` `sharp` `Remotion`
+`React` `Three.js` `GSAP` `Node.js`
 
-### 🧴 [ESSENCS](https://github.com/zOspin/ESSENCS)
-E-commerce de perfumería con catálogo en JSON, filtros por género y notas olfativas, bolsa de compras, pedidos por WhatsApp, 11 idiomas y panel de administración local. Probado con Playwright.
+### 💰 [FinTrack](https://github.com/zOspin/Fintrack)
+Finanzas personales con API REST y **JARVIS**, un asistente de IA que consulta y registra movimientos mediante *function calling*, sin acceso directo a SQL.
 
-`React 19` `Tailwind CSS 4` `Vite` `Playwright` `i18n`
+`Node.js` `Express` `SQLite` `IA`
 
-### 🚧 LAUDESING *(en desarrollo · privado)*
-Sitio web para **Lau Designn**, estudio de diseño multidisciplinario en Medellín: intro cinematográfica con un mar en WebGL, portafolio con filtros y buscador, casos de estudio, servicios y contacto, en español e inglés. Proyecto para un cliente; el código no es público.
+### 🚧 LAU Designn *(en desarrollo · privado)*
+Sitio bilingüe para un estudio de diseño en Medellín, con intro cinematográfica en WebGL. Proyecto para un cliente.
 
-`Next.js` `TypeScript` `Tailwind CSS 4` `GSAP` `WebGL` `Three.js`
+`Next.js` `TypeScript` `Tailwind CSS 4` `WebGL`
+
+## Certificaciones recientes (Platzi)
+
+Redes Neuronales con TensorFlow · Redes Neuronales Convolucionales · Fundamentos de LLMs · NLP con Python · Liderazgo Empresarial · Comunicación Asertiva
+
+---
+
+✝️ *"Mejores son dos que uno."* — Eclesiastés 4:9
