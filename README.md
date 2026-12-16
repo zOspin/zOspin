@@ -8,7 +8,7 @@ También creo **contenido para redes sociales con inteligencia artificial**: pos
 - 📱 **Contenido con IA:** posts, carruseles, imágenes y videos para redes sociales
 - 🤖 **IA aplicada:** agentes y asistentes con *function calling*, desarrollo asistido por IA (Claude, Claude Code, MCP)
 - 🌱 **Aprendiendo:** redes neuronales, LLMs y NLP con Python
-- 🌐 **Portafolio:** _próximamente_
+- 🌐 **Portafolio:** [luntech.vercel.app](https://luntech.vercel.app)
 - 📫 **Contacto:** [LinkedIn](https://www.linkedin.com/in/emmanuel-ospina-londo%C3%B1o-05a246281/) · [Instagram](https://www.instagram.com/emmaospina_/) · [emmanuelospina758@gmail.com](mailto:emmanuelospina758@gmail.com)
 
 ## Tecnologías
