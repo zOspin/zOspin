@@ -2,7 +2,10 @@
 
 **Desarrollador de software** en Medellín, Colombia. Trabajo en **frontend, backend, automatizaciones e IA**: construyo productos completos, de la base de datos a la interfaz, y conecto la inteligencia artificial a procesos reales para que el trabajo repetitivo se haga solo.
 
-- 💻 **Lo que hago:** sitios y plataformas web, aplicaciones, automatizaciones e integraciones con IA
+También creo **contenido para redes sociales con inteligencia artificial**: posts, carruseles, imágenes, videos y textos, con el estilo de cada marca.
+
+- 💻 **Lo que hago:** software a la medida (frontend y backend), automatizaciones e integraciones con IA
+- 📱 **Contenido con IA:** posts, carruseles, imágenes y videos para redes sociales
 - 🤖 **IA aplicada:** agentes y asistentes con *function calling*, desarrollo asistido por IA (Claude, Claude Code, MCP)
 - 🌱 **Aprendiendo:** redes neuronales, LLMs y NLP con Python
 - 🌐 **Portafolio:** _próximamente_
@@ -51,6 +54,7 @@
 
 | | |
 |---|---|
+| 📱 **Contenido para redes con IA** | Posts, carruseles, imágenes y videos con IA, con tu estilo y en menos tiempo |
 | 🌐 **Sitios y plataformas web** | Desde una landing que vende hasta la plataforma que opera un negocio |
 | 📱 **Aplicaciones y productos digitales** | De la idea al lanzamiento: diseño, desarrollo y despliegue |
 | ⚙️ **Automatizaciones** | Flujos, integraciones, agentes con IA y ventas por WhatsApp |
